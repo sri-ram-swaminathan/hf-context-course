@@ -1,0 +1,11 @@
+{
+  "name": "local-example-plugins",
+  "owner": { "name": "sri" },
+  "plugins": [
+    {
+      "name": "text-processor-plugin",
+      "source": "./text-processor-plugin",
+      "description": "Text analysis skills"
+    }
+  ]
+}
