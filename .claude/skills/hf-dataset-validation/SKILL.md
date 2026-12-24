@@ -1,6 +1,6 @@
 ---
 name: "hf-dataset-validation"
-description: "Validate Hugging Face datasets for schema, format, and data quality issues. Use when checking datasets before publishing, training, or sharing."
+description: "Validate Hugging Face datasets for schema, format, and data quality issues. Use whenever asked to validate, check or review a dataset or CSV, Parquet, Arrow or JSON data file, or whether it is ready to share, publish, upload or train on, even if Hugging Face or 'validation' is not mentioned."
 license: "MIT"
 compatibility: "Python 3.8+, requires pandas and datasets"
 metadata:
