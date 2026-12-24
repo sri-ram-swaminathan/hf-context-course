@@ -5,7 +5,9 @@ description = "Add your description here"
 readme = "README.md"
 requires-python = ">=3.14"
 dependencies = [
-    "gradio[mcp]>=6",
+    "fastapi>=0.168.4",
+    "gradio[mcp]>=4.41",
     "mcp[cli]>=1.30,<2",
     "pandas>=3.1.2",
+    "uvicorn[standard]>=0.58.0",
 ]
